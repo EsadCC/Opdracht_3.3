@@ -1,0 +1,32 @@
+body
+{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    float: left;
+}
+
+th, td
+{
+    padding: 8px;
+    text-align: left;
+}
+
+tr:nth-child(even)
+{
+    background-color: #e8e6e6;
+}
+
+th 
+{
+    background-color: #feffff;
+    color: rgb(255, 140, 0);
+}
+
+h1 
+{
+    text-align: center;
+    color: rgb(255, 140, 0);
+}
